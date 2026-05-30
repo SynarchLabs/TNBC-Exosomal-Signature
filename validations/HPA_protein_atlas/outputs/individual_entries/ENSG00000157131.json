@@ -1,0 +1,152 @@
+{
+  "Gene": "C8A",
+  "Gene synonym": [],
+  "Ensembl": "ENSG00000157131",
+  "Gene description": "Complement C8 alpha chain",
+  "Uniprot": [
+    "P07357"
+  ],
+  "Chromosome": "1",
+  "Position": "56854768-56918223",
+  "Protein class": [
+    "Disease related genes",
+    "Human disease related genes",
+    "Plasma proteins",
+    "Potential drug targets",
+    "Predicted secreted proteins",
+    "Transporters"
+  ],
+  "Biological process": [
+    "Complement alternate pathway",
+    "Complement pathway",
+    "Cytolysis",
+    "Immunity",
+    "Innate immunity"
+  ],
+  "Molecular function": null,
+  "Disease involvement": [
+    "Disease variant"
+  ],
+  "Evidence": "Evidence at protein level",
+  "HPA evidence": "Evidence at protein level",
+  "UniProt evidence": "Evidence at protein level",
+  "NeXtProt evidence": "Evidence at protein level",
+  "RNA tissue specificity": "Tissue enriched",
+  "RNA tissue distribution": "Detected in some",
+  "RNA tissue specificity score": "277",
+  "RNA tissue specific nTPM": {
+    "liver": "464.3"
+  },
+  "RNA single cell type specificity": "Cell type enriched",
+  "RNA single cell type distribution": "Detected in some",
+  "RNA single cell type specificity score": "33",
+  "RNA single cell type specific nCPM": {
+    "Hepatocytes": "385.0"
+  },
+  "RNA single nuclei brain specificity": "Not detected",
+  "RNA single nuclei brain distribution": "Not detected",
+  "RNA single nuclei brain specificity score": null,
+  "RNA single nuclei brain specific nCPM": null,
+  "RNA cancer specificity": "Cancer enriched",
+  "RNA cancer distribution": "Detected in single",
+  "RNA cancer specificity score": "123",
+  "RNA cancer specific pTPM": {
+    "Liver Hepatocellular Carcinoma (TCGA)": "105.3"
+  },
+  "RNA brain regional specificity": "Not detected",
+  "RNA brain regional distribution": "Not detected",
+  "RNA brain regional specificity score": null,
+  "RNA brain regional specific nTPM": null,
+  "RNA blood cell specificity": "Not detected in immune cells",
+  "RNA blood cell distribution": "Not detected",
+  "RNA blood cell specificity score": null,
+  "RNA blood cell specific nTPM": null,
+  "RNA blood lineage specificity": "Not detected",
+  "RNA blood lineage distribution": "Not detected",
+  "RNA blood lineage specificity score": null,
+  "RNA blood lineage specific nTPM": null,
+  "RNA cell line specificity": "Not detected",
+  "RNA cell line distribution": "Not detected",
+  "RNA cell line specificity score": null,
+  "RNA cell line specific nTPM": null,
+  "RNA tissue cell type enrichment": [
+    "Liver - Hepatocytes"
+  ],
+  "RNA mouse brain regional specificity": "Not detected",
+  "RNA mouse brain regional distribution": "Not detected",
+  "RNA mouse brain regional specificity score": null,
+  "RNA mouse brain regional specific nTPM": null,
+  "RNA pig brain regional specificity": "Not detected",
+  "RNA pig brain regional distribution": "Not detected",
+  "RNA pig brain regional specificity score": null,
+  "RNA pig brain regional specific nTPM": null,
+  "Antibody": [
+    "HPA077621"
+  ],
+  "Reliability (IH)": null,
+  "Reliability (Mouse Brain)": null,
+  "Reliability (IF)": "Supported",
+  "Subcellular location": [
+    "Plasma membrane"
+  ],
+  "Secretome location": "Secreted to blood",
+  "Secretome function": "Complement pathway",
+  "CCD Protein": "NA",
+  "CCD Transcript": "NA",
+  "Blood concentration - Conc. blood IM [pg/L]": null,
+  "Blood concentration - Conc. blood MS [pg/L]": "15000000000",
+  "Blood expression cluster": null,
+  "Tissue expression cluster": "Cluster 53: Liver - Plasma proteins",
+  "Brain expression cluster": null,
+  "Cell line expression cluster": "Cluster 18: Liver cancer - Metabolism",
+  "Single cell expression cluster": "Cluster 25: Hepatocytes - Plasma protein synthesis & secretion",
+  "Interactions": 7,
+  "Subcellular main location": [
+    "Plasma membrane"
+  ],
+  "Subcellular additional location": null,
+  "Antibody RRID": {
+    "HPA077621": null
+  },
+  "Cancer prognostics - Bladder Urothelial Carcinoma (TCGA)": null,
+  "Cancer prognostics - Breast Invasive Carcinoma (TCGA)": null,
+  "Cancer prognostics - Breast Invasive Carcinoma (validation)": null,
+  "Cancer prognostics - Cervical Squamous Cell Carcinoma and Endocervical Adenocarcinoma (TCGA)": null,
+  "Cancer prognostics - Colon Adenocarcinoma (TCGA)": null,
+  "Cancer prognostics - Colon Adenocarcinoma (validation)": null,
+  "Cancer prognostics - Glioblastoma Multiforme (TCGA)": null,
+  "Cancer prognostics - Glioblastoma Multiforme (validation)": null,
+  "Cancer prognostics - Head and Neck Squamous Cell Carcinoma (TCGA)": null,
+  "Cancer prognostics - Kidney Chromophobe (TCGA)": null,
+  "Cancer prognostics - Kidney Renal Clear Cell Carcinoma (TCGA)": null,
+  "Cancer prognostics - Kidney Renal Clear Cell Carcinoma (validation)": null,
+  "Cancer prognostics - Kidney Renal Papillary Cell Carcinoma (TCGA)": null,
+  "Cancer prognostics - Liver Hepatocellular Carcinoma (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "9.39e-3"
+  },
+  "Cancer prognostics - Liver Hepatocellular Carcinoma (validation)": {
+    "prognostic type": "favorable",
+    "prognostic": "potential prognostic",
+    "is_prognostic": true,
+    "p_val": "1.71e-6"
+  },
+  "Cancer prognostics - Lung Adenocarcinoma (TCGA)": null,
+  "Cancer prognostics - Lung Adenocarcinoma (validation)": null,
+  "Cancer prognostics - Lung Squamous Cell Carcinoma (TCGA)": null,
+  "Cancer prognostics - Lung Squamous Cell Carcinoma (validation)": null,
+  "Cancer prognostics - Ovary Serous Cystadenocarcinoma (TCGA)": null,
+  "Cancer prognostics - Ovary Serous Cystadenocarcinoma (validation)": null,
+  "Cancer prognostics - Pancreatic Adenocarcinoma (TCGA)": null,
+  "Cancer prognostics - Pancreatic Adenocarcinoma (validation)": null,
+  "Cancer prognostics - Prostate Adenocarcinoma (TCGA)": null,
+  "Cancer prognostics - Rectum Adenocarcinoma (TCGA)": null,
+  "Cancer prognostics - Rectum Adenocarcinoma (validation)": null,
+  "Cancer prognostics - Skin Cutaneous Melanoma (TCGA)": null,
+  "Cancer prognostics - Stomach Adenocarcinoma (TCGA)": null,
+  "Cancer prognostics - Testicular Germ Cell Tumor (TCGA)": null,
+  "Cancer prognostics - Thyroid Carcinoma (TCGA)": null,
+  "Cancer prognostics - Uterine Corpus Endometrial Carcinoma (TCGA)": null
+}

@@ -1,0 +1,2 @@
+category	term	number_of_genes	number_of_genes_in_background	ncbiTaxonId	inputGenes	preferredNames	p_value	fdr	description
+Function	GO:0044877	7	1261	9606	['9606.ENSP00000263735', '9606.ENSP00000298159', '9606.ENSP00000330074', '9606.ENSP00000346839', '9606.ENSP00000354458', '9606.ENSP00000371958', '9606.ENSP00000497910']	['EPCAM', 'CFL2', 'H1-5', 'FN1', 'C8A', 'CD9', 'B2M']	1.18e-06	0.0058	Protein-containing complex binding

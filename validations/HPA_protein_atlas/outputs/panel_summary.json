@@ -1,0 +1,529 @@
+[
+  {
+    "Gene":"B2M",
+    "Gene synonym":[
+
+    ],
+    "Ensembl":"ENSG00000166710",
+    "Gene description":"Beta-2-microglobulin",
+    "Uniprot":[
+      "P61769"
+    ],
+    "Protein class":[
+      "Cancer-related genes",
+      "Disease related genes",
+      "Human disease related genes",
+      "Plasma proteins",
+      "Potential drug targets",
+      "Predicted secreted proteins",
+      "Transporters"
+    ],
+    "Biological process":[
+      "Immunity"
+    ],
+    "Molecular function":null,
+    "Disease involvement":[
+      "Amyloidosis",
+      "Cancer-related genes",
+      "Disease variant"
+    ],
+    "RNA tissue specificity":"Low tissue specificity",
+    "RNA tissue distribution":"Detected in all",
+    "RNA tissue specificity score":null,
+    "RNA tissue specific nTPM":null,
+    "RNA cancer specificity":"Low cancer specificity",
+    "RNA cancer distribution":"Detected in all",
+    "RNA cancer specificity score":null,
+    "RNA cancer specific pTPM":null,
+    "Reliability (IH)":"Enhanced",
+    "Subcellular location":[
+      "Golgi apparatus",
+      "Plasma membrane",
+      "Cytosol"
+    ],
+    "Subcellular main location":[
+      "Golgi apparatus",
+      "Plasma membrane"
+    ],
+    "Subcellular additional location":[
+      "Cytosol"
+    ],
+    "Cancer prognostics - Breast Invasive Carcinoma (TCGA)":{
+      "prognostic type":"",
+      "prognostic":"unprognostic",
+      "is_prognostic":false,
+      "p_val":"1.23e-1"
+    },
+    "Cancer prognostics - Breast Invasive Carcinoma (validation)":{
+      "prognostic type":"",
+      "prognostic":"unprognostic",
+      "is_prognostic":false,
+      "p_val":"1.58e-1"
+    },
+    "query_gene":"B2M",
+    "matched_alias":"B2M"
+  },
+  {
+    "Gene":"C8A",
+    "Gene synonym":[
+
+    ],
+    "Ensembl":"ENSG00000157131",
+    "Gene description":"Complement C8 alpha chain",
+    "Uniprot":[
+      "P07357"
+    ],
+    "Protein class":[
+      "Disease related genes",
+      "Human disease related genes",
+      "Plasma proteins",
+      "Potential drug targets",
+      "Predicted secreted proteins",
+      "Transporters"
+    ],
+    "Biological process":[
+      "Complement alternate pathway",
+      "Complement pathway",
+      "Cytolysis",
+      "Immunity",
+      "Innate immunity"
+    ],
+    "Molecular function":null,
+    "Disease involvement":[
+      "Disease variant"
+    ],
+    "RNA tissue specificity":"Tissue enriched",
+    "RNA tissue distribution":"Detected in some",
+    "RNA tissue specificity score":"277",
+    "RNA tissue specific nTPM":{
+      "liver":"464.3"
+    },
+    "RNA cancer specificity":"Cancer enriched",
+    "RNA cancer distribution":"Detected in single",
+    "RNA cancer specificity score":"123",
+    "RNA cancer specific pTPM":{
+      "Liver Hepatocellular Carcinoma (TCGA)":"105.3"
+    },
+    "Reliability (IH)":null,
+    "Subcellular location":[
+      "Plasma membrane"
+    ],
+    "Subcellular main location":[
+      "Plasma membrane"
+    ],
+    "Subcellular additional location":null,
+    "Cancer prognostics - Breast Invasive Carcinoma (TCGA)":null,
+    "Cancer prognostics - Breast Invasive Carcinoma (validation)":null,
+    "query_gene":"C8A",
+    "matched_alias":"C8A"
+  },
+  {
+    "Gene":"CD9",
+    "Gene synonym":[
+      "BA2",
+      "MIC3",
+      "MRP-1",
+      "P24",
+      "TSPAN29"
+    ],
+    "Ensembl":"ENSG00000010278",
+    "Gene description":"CD9 molecule",
+    "Uniprot":[
+      "P21926"
+    ],
+    "Protein class":[
+      "Cancer-related genes",
+      "CD markers",
+      "Plasma proteins",
+      "Predicted membrane proteins",
+      "Transporters"
+    ],
+    "Biological process":[
+      "Cell adhesion",
+      "Fertilization"
+    ],
+    "Molecular function":null,
+    "Disease involvement":[
+      "Cancer-related genes"
+    ],
+    "RNA tissue specificity":"Low tissue specificity",
+    "RNA tissue distribution":"Detected in all",
+    "RNA tissue specificity score":null,
+    "RNA tissue specific nTPM":null,
+    "RNA cancer specificity":"Low cancer specificity",
+    "RNA cancer distribution":"Detected in all",
+    "RNA cancer specificity score":null,
+    "RNA cancer specific pTPM":null,
+    "Reliability (IH)":"Supported",
+    "Subcellular location":[
+      "Plasma membrane"
+    ],
+    "Subcellular main location":[
+      "Plasma membrane"
+    ],
+    "Subcellular additional location":null,
+    "Cancer prognostics - Breast Invasive Carcinoma (TCGA)":{
+      "prognostic type":"",
+      "prognostic":"unprognostic",
+      "is_prognostic":false,
+      "p_val":"1.03e-1"
+    },
+    "Cancer prognostics - Breast Invasive Carcinoma (validation)":{
+      "prognostic type":"",
+      "prognostic":"unprognostic",
+      "is_prognostic":false,
+      "p_val":"5.66e-2"
+    },
+    "query_gene":"CD9",
+    "matched_alias":"CD9"
+  },
+  {
+    "Gene":"CFL2",
+    "Gene synonym":[
+      "NEM7"
+    ],
+    "Ensembl":"ENSG00000165410",
+    "Gene description":"Cofilin 2",
+    "Uniprot":[
+      "Q9Y281"
+    ],
+    "Protein class":[
+      "Disease related genes",
+      "Human disease related genes",
+      "Plasma proteins",
+      "Predicted intracellular proteins"
+    ],
+    "Biological process":null,
+    "Molecular function":[
+      "Actin-binding"
+    ],
+    "Disease involvement":[
+      "Disease variant",
+      "Nemaline myopathy"
+    ],
+    "RNA tissue specificity":"Group enriched",
+    "RNA tissue distribution":"Detected in all",
+    "RNA tissue specificity score":"5",
+    "RNA tissue specific nTPM":{
+      "heart muscle":"348.8",
+      "skeletal muscle":"674.8",
+      "tongue":"640.8"
+    },
+    "RNA cancer specificity":"Low cancer specificity",
+    "RNA cancer distribution":"Detected in all",
+    "RNA cancer specificity score":null,
+    "RNA cancer specific pTPM":null,
+    "Reliability (IH)":"Enhanced",
+    "Subcellular location":[
+      "Nucleoplasm",
+      "Plasma membrane",
+      "Cytosol"
+    ],
+    "Subcellular main location":[
+      "Plasma membrane"
+    ],
+    "Subcellular additional location":[
+      "Nucleoplasm",
+      "Cytosol"
+    ],
+    "Cancer prognostics - Breast Invasive Carcinoma (TCGA)":{
+      "prognostic type":"",
+      "prognostic":"unprognostic",
+      "is_prognostic":false,
+      "p_val":"1.04e-1"
+    },
+    "Cancer prognostics - Breast Invasive Carcinoma (validation)":{
+      "prognostic type":"",
+      "prognostic":"unprognostic",
+      "is_prognostic":false,
+      "p_val":"1.23e-1"
+    },
+    "query_gene":"CFL2",
+    "matched_alias":"CFL2"
+  },
+  {
+    "Gene":"H1-5",
+    "Gene synonym":[
+      "H1b",
+      "H1F5",
+      "H1s-3",
+      "HIST1H1B"
+    ],
+    "Ensembl":"ENSG00000184357",
+    "Gene description":"H1.5 linker histone, cluster member",
+    "Uniprot":[
+      "P16401"
+    ],
+    "Protein class":[
+      "Plasma proteins",
+      "Predicted intracellular proteins"
+    ],
+    "Biological process":null,
+    "Molecular function":[
+      "DNA-binding"
+    ],
+    "Disease involvement":null,
+    "RNA tissue specificity":"Group enriched",
+    "RNA tissue distribution":"Detected in some",
+    "RNA tissue specificity score":"6",
+    "RNA tissue specific nTPM":{
+      "bone marrow":"7.3",
+      "lymphoid tissue":"1.9"
+    },
+    "RNA cancer specificity":"Group enriched",
+    "RNA cancer distribution":"Detected in many",
+    "RNA cancer specificity score":"5",
+    "RNA cancer specific pTPM":{
+      "Bladder Urothelial Carcinoma (TCGA)":"12.8",
+      "Colon Adenocarcinoma (TCGA)":"22.7",
+      "Lung Adenocarcinoma (TCGA)":"6.3",
+      "Uterine Corpus Endometrial Carcinoma (TCGA)":"10.0"
+    },
+    "Reliability (IH)":"Supported",
+    "Subcellular location":[
+      "Nucleoplasm"
+    ],
+    "Subcellular main location":[
+      "Nucleoplasm"
+    ],
+    "Subcellular additional location":null,
+    "Cancer prognostics - Breast Invasive Carcinoma (TCGA)":{
+      "prognostic type":"",
+      "prognostic":"unprognostic",
+      "is_prognostic":false,
+      "p_val":"6.88e-2"
+    },
+    "Cancer prognostics - Breast Invasive Carcinoma (validation)":null,
+    "query_gene":"H1-5",
+    "matched_alias":"H1-5"
+  },
+  {
+    "Gene":"H2AZ2",
+    "Gene synonym":[
+      "H2AFV",
+      "H2AV",
+      "MGC10170",
+      "MGC10831",
+      "MGC1947"
+    ],
+    "Ensembl":"ENSG00000105968",
+    "Gene description":"H2A.Z variant histone 2",
+    "Uniprot":[
+      "Q71UI9"
+    ],
+    "Protein class":[
+      "Predicted intracellular proteins"
+    ],
+    "Biological process":null,
+    "Molecular function":[
+      "DNA-binding"
+    ],
+    "Disease involvement":null,
+    "RNA tissue specificity":"Low tissue specificity",
+    "RNA tissue distribution":"Detected in all",
+    "RNA tissue specificity score":null,
+    "RNA tissue specific nTPM":null,
+    "RNA cancer specificity":"Low cancer specificity",
+    "RNA cancer distribution":"Detected in all",
+    "RNA cancer specificity score":null,
+    "RNA cancer specific pTPM":null,
+    "Reliability (IH)":"Supported",
+    "Subcellular location":null,
+    "Subcellular main location":null,
+    "Subcellular additional location":null,
+    "Cancer prognostics - Breast Invasive Carcinoma (TCGA)":{
+      "prognostic type":"",
+      "prognostic":"unprognostic",
+      "is_prognostic":false,
+      "p_val":"5.02e-3"
+    },
+    "Cancer prognostics - Breast Invasive Carcinoma (validation)":null,
+    "query_gene":"H2AZ2",
+    "matched_alias":"H2AZ2"
+  },
+  {
+    "Gene":"HEXA",
+    "Gene synonym":[
+
+    ],
+    "Ensembl":"ENSG00000213614",
+    "Gene description":"Hexosaminidase subunit alpha",
+    "Uniprot":[
+      "P06865"
+    ],
+    "Protein class":[
+      "Candidate cardiovascular disease genes",
+      "Disease related genes",
+      "Enzymes",
+      "Human disease related genes",
+      "Metabolic proteins",
+      "Plasma proteins",
+      "Potential drug targets",
+      "Predicted intracellular proteins"
+    ],
+    "Biological process":[
+      "Lipid metabolism"
+    ],
+    "Molecular function":[
+      "Glycosidase",
+      "Hydrolase"
+    ],
+    "Disease involvement":[
+      "Disease variant",
+      "Gangliosidosis",
+      "Neurodegeneration"
+    ],
+    "RNA tissue specificity":"Low tissue specificity",
+    "RNA tissue distribution":"Detected in all",
+    "RNA tissue specificity score":null,
+    "RNA tissue specific nTPM":null,
+    "RNA cancer specificity":"Low cancer specificity",
+    "RNA cancer distribution":"Detected in all",
+    "RNA cancer specificity score":null,
+    "RNA cancer specific pTPM":null,
+    "Reliability (IH)":"Supported",
+    "Subcellular location":[
+      "Vesicles",
+      "Cytosol"
+    ],
+    "Subcellular main location":[
+      "Vesicles"
+    ],
+    "Subcellular additional location":[
+      "Cytosol"
+    ],
+    "Cancer prognostics - Breast Invasive Carcinoma (TCGA)":{
+      "prognostic type":"",
+      "prognostic":"unprognostic",
+      "is_prognostic":false,
+      "p_val":"2.22e-1"
+    },
+    "Cancer prognostics - Breast Invasive Carcinoma (validation)":{
+      "prognostic type":"",
+      "prognostic":"unprognostic",
+      "is_prognostic":false,
+      "p_val":"8.04e-2"
+    },
+    "query_gene":"HEXA",
+    "matched_alias":"HEXA"
+  },
+  {
+    "Gene":"RPL7",
+    "Gene synonym":[
+      "humL7-1",
+      "L7"
+    ],
+    "Ensembl":"ENSG00000147604",
+    "Gene description":"Ribosomal protein L7",
+    "Uniprot":[
+      "P18124"
+    ],
+    "Protein class":[
+      "Essential proteins",
+      "Plasma proteins",
+      "Predicted intracellular proteins",
+      "Ribosomal proteins"
+    ],
+    "Biological process":null,
+    "Molecular function":[
+      "Ribonucleoprotein",
+      "Ribosomal protein",
+      "RNA-binding"
+    ],
+    "Disease involvement":null,
+    "RNA tissue specificity":"Low tissue specificity",
+    "RNA tissue distribution":"Detected in all",
+    "RNA tissue specificity score":null,
+    "RNA tissue specific nTPM":null,
+    "RNA cancer specificity":"Low cancer specificity",
+    "RNA cancer distribution":"Detected in all",
+    "RNA cancer specificity score":null,
+    "RNA cancer specific pTPM":null,
+    "Reliability (IH)":"Approved",
+    "Subcellular location":[
+      "Nucleoli",
+      "Endoplasmic reticulum",
+      "Cytosol"
+    ],
+    "Subcellular main location":[
+      "Endoplasmic reticulum",
+      "Cytosol"
+    ],
+    "Subcellular additional location":[
+      "Nucleoli"
+    ],
+    "Cancer prognostics - Breast Invasive Carcinoma (TCGA)":{
+      "prognostic type":"",
+      "prognostic":"unprognostic",
+      "is_prognostic":false,
+      "p_val":"2.42e-1"
+    },
+    "Cancer prognostics - Breast Invasive Carcinoma (validation)":{
+      "prognostic type":"",
+      "prognostic":"unprognostic",
+      "is_prognostic":false,
+      "p_val":"2.17e-1"
+    },
+    "query_gene":"RPL7",
+    "matched_alias":"RPL7"
+  },
+  {
+    "Gene":"RPS10",
+    "Gene synonym":[
+      "MGC88819",
+      "S10"
+    ],
+    "Ensembl":"ENSG00000124614",
+    "Gene description":"Ribosomal protein S10",
+    "Uniprot":[
+      "P46783"
+    ],
+    "Protein class":[
+      "Disease related genes",
+      "Essential proteins",
+      "Human disease related genes",
+      "Plasma proteins",
+      "Predicted intracellular proteins",
+      "Predicted membrane proteins",
+      "Ribosomal proteins"
+    ],
+    "Biological process":null,
+    "Molecular function":[
+      "Ribonucleoprotein",
+      "Ribosomal protein"
+    ],
+    "Disease involvement":[
+      "Diamond-Blackfan anemia"
+    ],
+    "RNA tissue specificity":"Low tissue specificity",
+    "RNA tissue distribution":"Detected in all",
+    "RNA tissue specificity score":null,
+    "RNA tissue specific nTPM":null,
+    "RNA cancer specificity":"Low cancer specificity",
+    "RNA cancer distribution":"Detected in all",
+    "RNA cancer specificity score":null,
+    "RNA cancer specific pTPM":null,
+    "Reliability (IH)":"Approved",
+    "Subcellular location":[
+      "Cytosol"
+    ],
+    "Subcellular main location":[
+      "Cytosol"
+    ],
+    "Subcellular additional location":null,
+    "Cancer prognostics - Breast Invasive Carcinoma (TCGA)":{
+      "prognostic type":"",
+      "prognostic":"unprognostic",
+      "is_prognostic":false,
+      "p_val":"2.64e-1"
+    },
+    "Cancer prognostics - Breast Invasive Carcinoma (validation)":{
+      "prognostic type":"",
+      "prognostic":"unprognostic",
+      "is_prognostic":false,
+      "p_val":"2.54e-1"
+    },
+    "query_gene":"RPS10",
+    "matched_alias":"RPS10"
+  }
+]

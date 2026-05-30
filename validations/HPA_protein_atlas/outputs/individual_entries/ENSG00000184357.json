@@ -1,0 +1,219 @@
+{
+  "Gene": "H1-5",
+  "Gene synonym": [
+    "H1b",
+    "H1F5",
+    "H1s-3",
+    "HIST1H1B"
+  ],
+  "Ensembl": "ENSG00000184357",
+  "Gene description": "H1.5 linker histone, cluster member",
+  "Uniprot": [
+    "P16401"
+  ],
+  "Chromosome": "6",
+  "Position": "27866792-27867588",
+  "Protein class": [
+    "Plasma proteins",
+    "Predicted intracellular proteins"
+  ],
+  "Biological process": null,
+  "Molecular function": [
+    "DNA-binding"
+  ],
+  "Disease involvement": null,
+  "Evidence": "Evidence at protein level",
+  "HPA evidence": "Evidence at protein level",
+  "UniProt evidence": "Evidence at protein level",
+  "NeXtProt evidence": "Evidence at protein level",
+  "RNA tissue specificity": "Group enriched",
+  "RNA tissue distribution": "Detected in some",
+  "RNA tissue specificity score": "6",
+  "RNA tissue specific nTPM": {
+    "bone marrow": "7.3",
+    "lymphoid tissue": "1.9"
+  },
+  "RNA single cell type specificity": "Group enriched",
+  "RNA single cell type distribution": "Detected in many",
+  "RNA single cell type specificity score": "4",
+  "RNA single cell type specific nCPM": {
+    "Erythrocyte progenitors": "703.2",
+    "Megakaryocyte progenitors": "312.7",
+    "Monocyte progenitors": "315.7"
+  },
+  "RNA single nuclei brain specificity": "Not detected",
+  "RNA single nuclei brain distribution": "Not detected",
+  "RNA single nuclei brain specificity score": null,
+  "RNA single nuclei brain specific nCPM": null,
+  "RNA cancer specificity": "Group enriched",
+  "RNA cancer distribution": "Detected in many",
+  "RNA cancer specificity score": "5",
+  "RNA cancer specific pTPM": {
+    "Bladder Urothelial Carcinoma (TCGA)": "12.8",
+    "Colon Adenocarcinoma (TCGA)": "22.7",
+    "Lung Adenocarcinoma (TCGA)": "6.3",
+    "Uterine Corpus Endometrial Carcinoma (TCGA)": "10.0"
+  },
+  "RNA brain regional specificity": "Low region specificity",
+  "RNA brain regional distribution": "Detected in all",
+  "RNA brain regional specificity score": null,
+  "RNA brain regional specific nTPM": null,
+  "RNA blood cell specificity": "Low immune cell specificity",
+  "RNA blood cell distribution": "Detected in many",
+  "RNA blood cell specificity score": null,
+  "RNA blood cell specific nTPM": null,
+  "RNA blood lineage specificity": "Group enriched",
+  "RNA blood lineage distribution": "Detected in many",
+  "RNA blood lineage specificity score": "5",
+  "RNA blood lineage specific nTPM": {
+    "B-cells": "10.3",
+    "dendritic cells": "12.2",
+    "T-cells": "3.3"
+  },
+  "RNA cell line specificity": "Low cancer specificity",
+  "RNA cell line distribution": "Detected in some",
+  "RNA cell line specificity score": null,
+  "RNA cell line specific nTPM": null,
+  "RNA tissue cell type enrichment": null,
+  "RNA mouse brain regional specificity": "Not detected",
+  "RNA mouse brain regional distribution": "Not detected",
+  "RNA mouse brain regional specificity score": null,
+  "RNA mouse brain regional specific nTPM": null,
+  "RNA pig brain regional specificity": null,
+  "RNA pig brain regional distribution": null,
+  "RNA pig brain regional specificity score": null,
+  "RNA pig brain regional specific nTPM": null,
+  "Antibody": [
+    "CAB012241",
+    "HPA055907",
+    "HPA060331"
+  ],
+  "Reliability (IH)": "Supported",
+  "Reliability (Mouse Brain)": null,
+  "Reliability (IF)": "Supported",
+  "Subcellular location": [
+    "Nucleoplasm"
+  ],
+  "Secretome location": null,
+  "Secretome function": null,
+  "CCD Protein": "NA",
+  "CCD Transcript": "NA",
+  "Blood concentration - Conc. blood IM [pg/L]": null,
+  "Blood concentration - Conc. blood MS [pg/L]": "9600000",
+  "Blood expression cluster": "Cluster 23: B-cells - Immunoglobulins",
+  "Tissue expression cluster": "Cluster 44: Bone marrow - Nuclear processes",
+  "Brain expression cluster": "Cluster 25: Non-specific - Transcription",
+  "Cell line expression cluster": "Cluster 41: Non-specific - Nucleosome assembly",
+  "Single cell expression cluster": "Cluster 66: Erythroid cells - Erythroid differentiation and maturation",
+  "Interactions": 74,
+  "Subcellular main location": [
+    "Nucleoplasm"
+  ],
+  "Subcellular additional location": null,
+  "Antibody RRID": {
+    "CAB012241": null,
+    "HPA055907": null,
+    "HPA060331": null
+  },
+  "Cancer prognostics - Bladder Urothelial Carcinoma (TCGA)": {
+    "prognostic type": "unfavorable",
+    "prognostic": "potential prognostic",
+    "is_prognostic": true,
+    "p_val": "6.41e-4"
+  },
+  "Cancer prognostics - Breast Invasive Carcinoma (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "6.88e-2"
+  },
+  "Cancer prognostics - Breast Invasive Carcinoma (validation)": null,
+  "Cancer prognostics - Cervical Squamous Cell Carcinoma and Endocervical Adenocarcinoma (TCGA)": {
+    "prognostic type": "favorable",
+    "prognostic": "potential prognostic",
+    "is_prognostic": true,
+    "p_val": "9.40e-6"
+  },
+  "Cancer prognostics - Colon Adenocarcinoma (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "1.86e-1"
+  },
+  "Cancer prognostics - Colon Adenocarcinoma (validation)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "9.82e-2"
+  },
+  "Cancer prognostics - Glioblastoma Multiforme (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "2.57e-1"
+  },
+  "Cancer prognostics - Glioblastoma Multiforme (validation)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "1.19e-1"
+  },
+  "Cancer prognostics - Head and Neck Squamous Cell Carcinoma (TCGA)": null,
+  "Cancer prognostics - Kidney Chromophobe (TCGA)": null,
+  "Cancer prognostics - Kidney Renal Clear Cell Carcinoma (TCGA)": null,
+  "Cancer prognostics - Kidney Renal Clear Cell Carcinoma (validation)": null,
+  "Cancer prognostics - Kidney Renal Papillary Cell Carcinoma (TCGA)": null,
+  "Cancer prognostics - Liver Hepatocellular Carcinoma (TCGA)": null,
+  "Cancer prognostics - Liver Hepatocellular Carcinoma (validation)": null,
+  "Cancer prognostics - Lung Adenocarcinoma (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "9.65e-2"
+  },
+  "Cancer prognostics - Lung Adenocarcinoma (validation)": null,
+  "Cancer prognostics - Lung Squamous Cell Carcinoma (TCGA)": null,
+  "Cancer prognostics - Lung Squamous Cell Carcinoma (validation)": null,
+  "Cancer prognostics - Ovary Serous Cystadenocarcinoma (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "1.75e-1"
+  },
+  "Cancer prognostics - Ovary Serous Cystadenocarcinoma (validation)": null,
+  "Cancer prognostics - Pancreatic Adenocarcinoma (TCGA)": null,
+  "Cancer prognostics - Pancreatic Adenocarcinoma (validation)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "2.05e-1"
+  },
+  "Cancer prognostics - Prostate Adenocarcinoma (TCGA)": null,
+  "Cancer prognostics - Rectum Adenocarcinoma (TCGA)": null,
+  "Cancer prognostics - Rectum Adenocarcinoma (validation)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "4.39e-1"
+  },
+  "Cancer prognostics - Skin Cutaneous Melanoma (TCGA)": null,
+  "Cancer prognostics - Stomach Adenocarcinoma (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "4.50e-3"
+  },
+  "Cancer prognostics - Testicular Germ Cell Tumor (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "2.36e-1"
+  },
+  "Cancer prognostics - Thyroid Carcinoma (TCGA)": null,
+  "Cancer prognostics - Uterine Corpus Endometrial Carcinoma (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "5.81e-2"
+  }
+}

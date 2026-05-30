@@ -1,0 +1,301 @@
+{
+  "Gene": "RPS10",
+  "Gene synonym": [
+    "MGC88819",
+    "S10"
+  ],
+  "Ensembl": "ENSG00000124614",
+  "Gene description": "Ribosomal protein S10",
+  "Uniprot": [
+    "P46783"
+  ],
+  "Chromosome": "6",
+  "Position": "34417454-34426069",
+  "Protein class": [
+    "Disease related genes",
+    "Essential proteins",
+    "Human disease related genes",
+    "Plasma proteins",
+    "Predicted intracellular proteins",
+    "Predicted membrane proteins",
+    "Ribosomal proteins"
+  ],
+  "Biological process": null,
+  "Molecular function": [
+    "Ribonucleoprotein",
+    "Ribosomal protein"
+  ],
+  "Disease involvement": [
+    "Diamond-Blackfan anemia"
+  ],
+  "Evidence": "Evidence at protein level",
+  "HPA evidence": "Evidence at protein level",
+  "UniProt evidence": "Evidence at protein level",
+  "NeXtProt evidence": "Evidence at protein level",
+  "RNA tissue specificity": "Low tissue specificity",
+  "RNA tissue distribution": "Detected in all",
+  "RNA tissue specificity score": null,
+  "RNA tissue specific nTPM": null,
+  "RNA single cell type specificity": "Cell type enhanced",
+  "RNA single cell type distribution": "Detected in many",
+  "RNA single cell type specificity score": null,
+  "RNA single cell type specific nCPM": {
+    "Enteric stem cells": "2419.2",
+    "Enteric transient amplifying cells": "2348.2",
+    "Epididymal basal cells": "2711.3",
+    "Epididymal efferent duct absorptive cells": "2625.2",
+    "Gastric progenitor cells": "3355.4",
+    "Paneth cells": "2223.8"
+  },
+  "RNA single nuclei brain specificity": "Low cell type specificity",
+  "RNA single nuclei brain distribution": "Detected in all",
+  "RNA single nuclei brain specificity score": null,
+  "RNA single nuclei brain specific nCPM": null,
+  "RNA cancer specificity": "Low cancer specificity",
+  "RNA cancer distribution": "Detected in all",
+  "RNA cancer specificity score": null,
+  "RNA cancer specific pTPM": null,
+  "RNA brain regional specificity": "Low region specificity",
+  "RNA brain regional distribution": "Detected in all",
+  "RNA brain regional specificity score": null,
+  "RNA brain regional specific nTPM": null,
+  "RNA blood cell specificity": "Low immune cell specificity",
+  "RNA blood cell distribution": "Detected in all",
+  "RNA blood cell specificity score": null,
+  "RNA blood cell specific nTPM": null,
+  "RNA blood lineage specificity": "Low lineage specificity",
+  "RNA blood lineage distribution": "Detected in all",
+  "RNA blood lineage specificity score": null,
+  "RNA blood lineage specific nTPM": null,
+  "RNA cell line specificity": "Low cancer specificity",
+  "RNA cell line distribution": "Detected in all",
+  "RNA cell line specificity score": null,
+  "RNA cell line specific nTPM": null,
+  "RNA tissue cell type enrichment": [
+    "Spleen - B-cells (Spleen)"
+  ],
+  "RNA mouse brain regional specificity": "Low region specificity",
+  "RNA mouse brain regional distribution": "Detected in all",
+  "RNA mouse brain regional specificity score": null,
+  "RNA mouse brain regional specific nTPM": null,
+  "RNA pig brain regional specificity": "Low region specificity",
+  "RNA pig brain regional distribution": "Detected in all",
+  "RNA pig brain regional specificity score": null,
+  "RNA pig brain regional specific nTPM": null,
+  "Antibody": [
+    "HPA047268",
+    "HPA048084"
+  ],
+  "Reliability (IH)": "Approved",
+  "Reliability (Mouse Brain)": null,
+  "Reliability (IF)": "Approved",
+  "Subcellular location": [
+    "Cytosol"
+  ],
+  "Secretome location": null,
+  "Secretome function": null,
+  "CCD Protein": "NA",
+  "CCD Transcript": "NA",
+  "Blood concentration - Conc. blood IM [pg/L]": null,
+  "Blood concentration - Conc. blood MS [pg/L]": "45000",
+  "Blood expression cluster": "Cluster 43: Non-specific - Transcription & Translation",
+  "Tissue expression cluster": "Cluster 54: Non-specific - Ribosome",
+  "Brain expression cluster": "Cluster 7: Non-specific - Ribosome",
+  "Cell line expression cluster": "Cluster 25: Non-specific - Ribosome",
+  "Single cell expression cluster": "Cluster 15: Non-specific - Protein processing",
+  "Interactions": 256,
+  "Subcellular main location": [
+    "Cytosol"
+  ],
+  "Subcellular additional location": null,
+  "Antibody RRID": {
+    "HPA047268": null,
+    "HPA048084": null
+  },
+  "Cancer prognostics - Bladder Urothelial Carcinoma (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "7.90e-3"
+  },
+  "Cancer prognostics - Breast Invasive Carcinoma (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "2.64e-1"
+  },
+  "Cancer prognostics - Breast Invasive Carcinoma (validation)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "2.54e-1"
+  },
+  "Cancer prognostics - Cervical Squamous Cell Carcinoma and Endocervical Adenocarcinoma (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "5.55e-3"
+  },
+  "Cancer prognostics - Colon Adenocarcinoma (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "1.44e-1"
+  },
+  "Cancer prognostics - Colon Adenocarcinoma (validation)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "1.69e-1"
+  },
+  "Cancer prognostics - Glioblastoma Multiforme (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "3.57e-2"
+  },
+  "Cancer prognostics - Glioblastoma Multiforme (validation)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "1.31e-2"
+  },
+  "Cancer prognostics - Head and Neck Squamous Cell Carcinoma (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "1.26e-2"
+  },
+  "Cancer prognostics - Kidney Chromophobe (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "2.05e-1"
+  },
+  "Cancer prognostics - Kidney Renal Clear Cell Carcinoma (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "1.33e-1"
+  },
+  "Cancer prognostics - Kidney Renal Clear Cell Carcinoma (validation)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "1.19e-1"
+  },
+  "Cancer prognostics - Kidney Renal Papillary Cell Carcinoma (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "3.11e-2"
+  },
+  "Cancer prognostics - Liver Hepatocellular Carcinoma (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "2.66e-3"
+  },
+  "Cancer prognostics - Liver Hepatocellular Carcinoma (validation)": {
+    "prognostic type": "unfavorable",
+    "prognostic": "potential prognostic",
+    "is_prognostic": true,
+    "p_val": "1.92e-5"
+  },
+  "Cancer prognostics - Lung Adenocarcinoma (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "7.57e-2"
+  },
+  "Cancer prognostics - Lung Adenocarcinoma (validation)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "4.78e-2"
+  },
+  "Cancer prognostics - Lung Squamous Cell Carcinoma (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "2.29e-3"
+  },
+  "Cancer prognostics - Lung Squamous Cell Carcinoma (validation)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "2.74e-1"
+  },
+  "Cancer prognostics - Ovary Serous Cystadenocarcinoma (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "7.76e-2"
+  },
+  "Cancer prognostics - Ovary Serous Cystadenocarcinoma (validation)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "1.14e-1"
+  },
+  "Cancer prognostics - Pancreatic Adenocarcinoma (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "3.15e-1"
+  },
+  "Cancer prognostics - Pancreatic Adenocarcinoma (validation)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "2.80e-1"
+  },
+  "Cancer prognostics - Prostate Adenocarcinoma (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "2.30e-1"
+  },
+  "Cancer prognostics - Rectum Adenocarcinoma (TCGA)": {
+    "prognostic type": "favorable",
+    "prognostic": "potential prognostic",
+    "is_prognostic": true,
+    "p_val": "3.91e-4"
+  },
+  "Cancer prognostics - Rectum Adenocarcinoma (validation)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "6.81e-2"
+  },
+  "Cancer prognostics - Skin Cutaneous Melanoma (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "8.01e-2"
+  },
+  "Cancer prognostics - Stomach Adenocarcinoma (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "1.76e-2"
+  },
+  "Cancer prognostics - Testicular Germ Cell Tumor (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "2.52e-1"
+  },
+  "Cancer prognostics - Thyroid Carcinoma (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "2.35e-1"
+  },
+  "Cancer prognostics - Uterine Corpus Endometrial Carcinoma (TCGA)": {
+    "prognostic type": "",
+    "prognostic": "unprognostic",
+    "is_prognostic": false,
+    "p_val": "1.75e-1"
+  }
+}

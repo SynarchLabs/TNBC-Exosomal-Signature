@@ -1,0 +1,10 @@
+query_gene,Gene,Reliability (IH),Reliability (IF),Subcellular location,Subcellular main location,Subcellular additional location,Antibody RRID,Antibody
+B2M,B2M,Enhanced,Enhanced,Golgi apparatus; Plasma membrane; Cytosol,Golgi apparatus; Plasma membrane,Cytosol,"{""CAB002572"": null, ""HPA006361"": null}",CAB002572; HPA006361
+C8A,C8A,,Supported,Plasma membrane,Plasma membrane,,"{""HPA077621"": null}",HPA077621
+CD9,CD9,Supported,Supported,Plasma membrane,Plasma membrane,,"{""CAB002490"": null}",CAB002490
+CFL2,CFL2,Enhanced,Approved,Nucleoplasm; Plasma membrane; Cytosol,Plasma membrane,Nucleoplasm; Cytosol,"{""CAB037078"": null, ""HPA045599"": null, ""HPA077782"": null}",CAB037078; HPA045599; HPA077782
+H1-5,H1-5,Supported,Supported,Nucleoplasm,Nucleoplasm,,"{""CAB012241"": null, ""HPA055907"": null, ""HPA060331"": null}",CAB012241; HPA055907; HPA060331
+H2AZ2,H2AZ2,Supported,,,,,"{""HPA057236"": null}",HPA057236
+HEXA,HEXA,Supported,Supported,Vesicles; Cytosol,Vesicles,Cytosol,"{""HPA018082"": null, ""HPA054583"": null}",HPA018082; HPA054583
+RPL7,RPL7,Approved,Supported,Nucleoli; Endoplasmic reticulum; Cytosol,Endoplasmic reticulum; Cytosol,Nucleoli,"{""HPA058373"": null}",HPA058373
+RPS10,RPS10,Approved,Approved,Cytosol,Cytosol,,"{""HPA047268"": null, ""HPA048084"": null}",HPA047268; HPA048084

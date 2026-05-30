@@ -1,0 +1,2 @@
+category,term,number_of_genes,number_of_genes_in_background,ncbiTaxonId,inputGenes,preferredNames,p_value,fdr,description
+Component,GO:0005925,4,416,9606,"['RPL7', 'CD9', 'RPS10', 'B2M']","['RPL7', 'CD9', 'RPS10', 'B2M']",2.35e-05,0.0482,Focal adhesion

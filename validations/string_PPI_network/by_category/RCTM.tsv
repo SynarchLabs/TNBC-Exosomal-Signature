@@ -1,0 +1,2 @@
+category	term	number_of_genes	number_of_genes_in_background	ncbiTaxonId	inputGenes	preferredNames	p_value	fdr	description
+RCTM	HSA-1643685	7	1702	9606	['9606.ENSP00000308405', '9606.ENSP00000339795', '9606.ENSP00000346839', '9606.ENSP00000371958', '9606.ENSP00000455114', '9606.ENSP00000481646', '9606.ENSP00000497910']	['H2AZ2', 'RPL7', 'FN1', 'CD9', 'HEXA', 'RPS10', 'B2M']	8.79e-06	0.0201	Disease

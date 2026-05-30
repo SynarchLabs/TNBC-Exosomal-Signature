@@ -1,0 +1,10 @@
+query_gene,Gene,breast_tcga_prognostic,breast_tcga_is_prognostic,breast_tcga_prognostic_type,breast_tcga_p_val,breast_validation_prognostic,breast_validation_is_prognostic,breast_validation_prognostic_type,breast_validation_p_val
+B2M,B2M,unprognostic,False,,1.23e-1,unprognostic,False,,1.58e-1
+C8A,C8A,,,,,,,,
+CD9,CD9,unprognostic,False,,1.03e-1,unprognostic,False,,5.66e-2
+CFL2,CFL2,unprognostic,False,,1.04e-1,unprognostic,False,,1.23e-1
+H1-5,H1-5,unprognostic,False,,6.88e-2,,,,
+H2AZ2,H2AZ2,unprognostic,False,,5.02e-3,,,,
+HEXA,HEXA,unprognostic,False,,2.22e-1,unprognostic,False,,8.04e-2
+RPL7,RPL7,unprognostic,False,,2.42e-1,unprognostic,False,,2.17e-1
+RPS10,RPS10,unprognostic,False,,2.64e-1,unprognostic,False,,2.54e-1

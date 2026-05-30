@@ -1,0 +1,34 @@
+{
+  "genes_requested": [
+    "HEXA",
+    "H2AZ2",
+    "B2M",
+    "RPL7",
+    "CFL2",
+    "C8A",
+    "RPS10",
+    "H1-5",
+    "CD9"
+  ],
+  "genes_resolved": [
+    "B2M",
+    "C8A",
+    "CD9",
+    "CFL2",
+    "H1-5",
+    "H2AZ2",
+    "HEXA",
+    "RPL7",
+    "RPS10"
+  ],
+  "genes_unresolved": [],
+  "files": {
+    "panel_summary": "panel_summary.csv",
+    "panel_report": "panel_report.csv",
+    "panel_expression_summary": "panel_expression_summary.csv",
+    "panel_function_summary": "panel_function_summary.csv",
+    "panel_breast_summary": "panel_breast_summary.csv",
+    "panel_location_summary": "panel_location_summary.csv",
+    "individual_entries_dir": "individual_entries/"
+  }
+}
